@@ -37,8 +37,6 @@ const channelIcons: Record<string, typeof Store> = {
 
 const HOME_HERO_SLIDES = [
   "/images/home1.png",
-  "/images/home2.png",
-  "/images/home3.png",
 ];
 
 export default function Home() {
