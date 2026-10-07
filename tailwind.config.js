@@ -8,14 +8,41 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ["IBM Plex Sans", "Segoe UI", "sans-serif"],
+        sans: ["Inter", "Segoe UI", "sans-serif"],
+        serif: ['"Cormorant Garamond"', "Georgia", "serif"],
       },
       colors: {
-        canvas: "#f6f9fc",
+        canvas: "#F8F7F2",
         surface: "#ffffff",
-        ink: "#0f172a",
-        muted: "#475569",
-        line: "#d8e2ea",
+        ink: "#2a2320",
+        muted: "#6b605a",
+        line: "#e8e1d5",
+        cream: {
+          50: "#FBFAF6",
+          100: "#F8F7F2",
+          200: "#F1EDE3",
+          300: "#E8E1D3",
+        },
+        charcoal: {
+          700: "#3a302b",
+          800: "#2a2320",
+          900: "#1a1613",
+        },
+        terracotta: {
+          400: "#d8956a",
+          500: "#c07a4f",
+          600: "#a4603a",
+        },
+        sage: {
+          400: "#8ea686",
+          500: "#6d8a66",
+          600: "#546f4f",
+        },
+        forest: {
+          500: "#3d5a4a",
+          600: "#2d4739",
+          700: "#1f3429",
+        },
         brand: {
           50: "#eef7fb",
           100: "#d9eef7",
@@ -30,9 +57,9 @@ export default {
           950: "#08273b",
         },
         accent: {
-          400: "#f4b84d",
-          500: "#e49a22",
-          600: "#c77f14",
+          400: "#d8956a",
+          500: "#c07a4f",
+          600: "#a4603a",
         },
       },
     },

@@ -113,7 +113,7 @@ export default function ProductDetails() {
                             <img
                               src={variant.imageSrc}
                               alt={`${variant.label} pack`}
-                              className="h-full w-full object-cover"
+                              className="h-full w-full object-contain"
                               loading="lazy"
                             />
                           ) : (
@@ -126,7 +126,7 @@ export default function ProductDetails() {
                         <div className="p-5">
                           <h3 className="text-2xl font-semibold tracking-tight text-brand-950">{variant.label}</h3>
                           <p className="mt-2 text-sm font-medium text-brand-800">{variant.packSize ?? "To be confirmed"}</p>
-                          {variant.price ? <p className="mt-2 text-sm font-semibold text-accent-600">{variant.price}</p> : null}
+
                           {variant.carton ? <p className="mt-2 text-sm text-muted">{variant.carton}</p> : null}
                         </div>
                       </article>
@@ -149,7 +149,7 @@ export default function ProductDetails() {
                             <img
                               src={variant.imageSrc}
                               alt={`${variant.label} pack`}
-                              className="h-full w-full object-contain"
+                              className="h-full w-full object-cover"
                               loading="lazy"
                             />
                           ) : (

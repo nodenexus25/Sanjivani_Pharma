@@ -1,7 +1,7 @@
+import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
-import { ProductCard } from "@/components/products/ProductCard";
 import { products, siteMeta } from "@/content/siteContent";
 import { usePageMeta } from "@/hooks/usePageMeta";
 
@@ -12,7 +12,7 @@ export default function Products() {
 
   usePageMeta({
     title: "Products | Sanjivani Pharma",
-    description: "Explore Sanjivani Pharma's flagship hand sanitizer and paracetamol product pages.",
+    description: "Explore Sanjivani Pharma's flagship hand sanitizer with full pack-size pricing, plus the broader pharma product portfolio for institutional enquiries.",
   });
 
   return (
@@ -23,22 +23,133 @@ export default function Products() {
         description="The products section now presents the Sanjivani Hand Sanitizer range with real pack sizes and pricing, while keeping the overall product architecture ready for future additions."
         image={siteMeta.heroImage}
         primaryAction={{ label: "Contact for Supply", href: "/contact" }}
-        secondaryAction={{ label: "Quality & Certifications", href: "/quality-certifications" }}
+        secondaryAction={{ label: "About the Plant", href: "/about" }}
       />
 
-      <section className="px-4 pb-20 pt-8 sm:px-6 lg:px-8">
+      <section className="px-4 py-24 sm:px-6 lg:px-8 lg:py-32">
         <div className="mx-auto max-w-7xl">
-          <SectionHeading
-            eyebrow="Portfolio Overview"
-            title="Current flagship products"
-            description="The sanitizer range now carries live commercial detail, while the page structure remains flexible enough for future portfolio expansion."
-          />
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {products.map((product) => (
-              <ProductCard key={product.slug} product={product} />
-            ))}
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.32em] text-[#c2185b] sm:text-xs">
+              Portfolio Overview
+            </p>
+            <h2 className="mt-5 font-editorial text-4xl font-semibold leading-[1.1] tracking-tight text-charcoal-800 sm:text-5xl lg:text-[3.5rem]">
+              Flagship products. Growing possibilities.
+            </h2>
+            <p className="mt-6 text-base leading-8 text-muted sm:text-[1.02rem]">
+              Sanjivani combines established healthcare products with a growing pharmaceutical portfolio focused on quality, reliability, and future-ready formulations.
+            </p>
           </div>
 
+          <div className="mt-20 lg:mt-28">
+            <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+              <div className="lg:col-span-7 group">
+                <div className="relative overflow-hidden rounded-2xl border border-line/70 bg-[linear-gradient(160deg,#ffffff_0%,#FBFAF6_40%,#F1EDE3_100%)] shadow-[0_18px_50px_-40px_rgba(42,35,32,0.18)] transition-all duration-[500ms] ease-[cubic-bezier(0.22,1,0.36,1)] sm:rounded-[1.25rem]">
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(194,24,91,0.05),transparent_55%)]" />
+                  <div className="relative flex items-center justify-center p-6 sm:p-10 lg:p-14">
+                    <img
+                      src={sanitizerProduct?.image ?? "/images/products/sanitizer/All-products,.avif"}
+                      alt="Sanjivani Advanced Hand Sanitizer — multiple bottle and container sizes"
+                      className="w-full max-w-[780px] object-contain transition-transform duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 lg:pl-4">
+                <span className="inline-flex items-center rounded-full bg-[#c2185b]/8 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#c2185b] sm:text-[11px]">
+                  Flagship Product · 01
+                </span>
+                <h3 className="mt-6 font-editorial text-3xl font-semibold leading-[1.1] tracking-tight text-charcoal-800 sm:text-4xl lg:text-[2.75rem]">
+                  Sanjivani Hand Sanitizer
+                </h3>
+                <p className="mt-5 text-base leading-8 text-muted sm:text-[1.02rem]">
+                  A specially formulated ethanol-based disinfectant engineered for hand hygiene and selected touch-surface disinfection — effective, instant-drying, and non-sticky.
+                </p>
+
+                <ul className="mt-8 space-y-4">
+                  {[
+                    "Ethanol-based formulation — effective hygiene partner",
+                    "6 retail pack sizes: 90 ml · 180 ml · 200 ml · 500 ml · 1 L · 5 L",
+                    "Bulk supply: 50 L · 100 L drums for institutions",
+                  ].map((point) => (
+                    <li key={point} className="flex items-start gap-3">
+                      <span className="mt-3 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#c2185b]" />
+                      <span className="text-sm leading-7 text-charcoal-700 sm:text-[0.95rem]">{point}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-10">
+                  <Link
+                    to="/products/hand-sanitizer"
+                    className="group/cta inline-flex items-center gap-2 text-sm font-semibold text-charcoal-800 transition-all duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)] hover:text-[#c2185b]"
+                  >
+                    <span className="tracking-wide">View product</span>
+                    <ArrowUpRight className="h-4 w-4 transition-transform duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-20 lg:mt-28">
+            <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+              <div className="lg:col-span-5 lg:order-1 lg:pr-4 order-2">
+                <span className="inline-flex items-center rounded-full bg-brand-500/10 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-700 sm:text-[11px]">
+                  R&amp;D Pipeline · 02
+                </span>
+                <h3 className="mt-6 font-editorial text-3xl font-semibold leading-[1.1] tracking-tight text-charcoal-800 sm:text-4xl lg:text-[2.75rem]">
+                  Paracetamol Tablets IP 500 mg
+                </h3>
+                <p className="mt-5 text-base leading-8 text-muted sm:text-[1.02rem]">
+                  A core pharmaceutical formulation under active development — positioned as part of Sanjivani's expanding compliance-led pharma portfolio.
+                </p>
+
+                <ul className="mt-8 space-y-4">
+                  {[
+                    "Core analgesic formulation — R&D pipeline product",
+                    "Retail blister + institutional pack designs under review",
+                    "Compliance-aligned documentation in progress",
+                  ].map((point) => (
+                    <li key={point} className="flex items-start gap-3">
+                      <span className="mt-3 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-brand-600" />
+                      <span className="text-sm leading-7 text-charcoal-700 sm:text-[0.95rem]">{point}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="mt-10">
+                  <Link
+                    to="/products/paracetamol"
+                    className="group/cta inline-flex items-center gap-2 text-sm font-semibold text-charcoal-800 transition-all duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)] hover:text-brand-700"
+                  >
+                    <span className="tracking-wide">View product</span>
+                    <ArrowUpRight className="h-4 w-4 transition-transform duration-[400ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5" />
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-7 lg:order-2 order-1 group">
+                <div className="relative overflow-hidden rounded-2xl border border-line/70 bg-[linear-gradient(160deg,#ffffff_0%,#eef7fb_40%,#d9eef7_100%)] shadow-[0_18px_50px_-40px_rgba(8,39,59,0.22)] transition-all duration-[500ms] ease-[cubic-bezier(0.22,1,0.36,1)] sm:rounded-[1.25rem]">
+                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(11,74,110,0.06),transparent_55%)]" />
+                  <div className="relative flex items-center justify-center p-6 sm:p-10 lg:p-14">
+                    <img
+                      src={products.find((p) => p.slug === "paracetamol")?.image ?? "/images/products/sanitizer/paracetamol.png"}
+                      alt="Sanjivani Paracetamol Tablets IP 500 mg — box and tablet bottle packaging"
+                      className="w-full max-w-[780px] object-contain transition-transform duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 pb-20 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
           {sanitizerProduct ? (
             <div className="mt-14 space-y-10">
               <SectionHeading
@@ -79,7 +190,7 @@ export default function Products() {
                       <div className="space-y-3 p-6">
                         <h4 className="text-2xl font-semibold tracking-tight text-brand-950">{variant.label}</h4>
                         <p className="text-sm font-medium text-brand-800">{variant.packSize}</p>
-                        {variant.price ? <p className="text-sm font-semibold text-accent-600">{variant.price}</p> : null}
+
                         {variant.carton ? <p className="text-sm leading-7 text-muted">{variant.carton}</p> : null}
                       </div>
                     </article>

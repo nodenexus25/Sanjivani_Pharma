@@ -16,13 +16,12 @@ describe("Sanjivani Pharma website", () => {
       </MemoryRouter>,
     );
 
-    expect(
-      view.getByRole("heading", {
-        name: /trusted sanitizer manufacturing for institutions, trade buyers, and daily hygiene use/i,
-      }),
-    ).toBeTruthy();
+    expect(view.getByRole("heading", { name: /our flagship sanitizer range, presented with procurement clarity\./i })).toBeTruthy();
     expect(view.getByRole("heading", { name: /sanjivani hand sanitizer/i })).toBeTruthy();
-    expect(view.getByRole("heading", { name: /^paracetamol$/i })).toBeTruthy();
+    expect(view.getByRole("heading", { name: /sanjivani group founded/i })).toBeTruthy();
+    expect(view.getByRole("heading", { name: /retail supply/i })).toBeTruthy();
+    expect(view.getByRole("heading", { name: /wholesale & stockist/i })).toBeTruthy();
+    expect(view.getByRole("heading", { level: 3, name: "Paracetamol" })).toBeTruthy();
   });
 
   it("validates required fields in the contact form", () => {

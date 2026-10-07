@@ -1,4 +1,5 @@
-import { Award, Landmark, Microscope } from "lucide-react";
+import { Award, Factory, Landmark, Microscope } from "lucide-react";
+import { cn } from "@/lib/utils";
 import { PageHero } from "@/components/common/PageHero";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { siteMeta, timeline } from "@/content/siteContent";
@@ -39,7 +40,7 @@ export default function About() {
         description="Sanjivani Hand Sanitizer is manufactured by Sahkar Maharshi Shankarrao Kolhe Sahkari Sakhar Karkhana, Kopargaon, and positioned as a practical, quality-checked product for daily hygiene and institutional use."
         image={siteMeta.plantImage}
         primaryAction={{ label: "Explore Products", href: "/products" }}
-        secondaryAction={{ label: "Quality & Certifications", href: "/quality-certifications" }}
+        secondaryAction={{ label: "Contact", href: "/contact" }}
       />
 
       <section className="px-4 py-10 sm:px-6 lg:px-8">
@@ -86,21 +87,74 @@ export default function About() {
         </div>
       </section>
 
-      <section className="px-4 py-10 sm:px-6 lg:px-8">
+      <section className="px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <SectionHeading
-            eyebrow="Plant Milestones"
-            title="The inauguration story should anchor public trust."
-            description="Rather than hiding the R&D plant in fine print, the site brings it to the foreground as a clear proof point for decision-makers evaluating supplier seriousness."
+            eyebrow="Our Journey"
+            title="Six decades of Sanjivani Group heritage, now serving pharma."
+            description="From the cooperative movement's founding in 1962 to today's pharma-grade sanitizer manufacturing, every milestone reflects the group's commitment to disciplined production and community trust."
           />
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {timeline.map((item) => (
-              <article key={item.title} className="rounded-[2rem] border border-line bg-surface p-8 shadow-[0_20px_45px_-36px_rgba(8,39,59,0.18)]">
-                <p className="text-xs font-semibold uppercase tracking-[0.28em] text-brand-700">{item.year}</p>
-                <h3 className="mt-4 text-3xl font-semibold tracking-tight text-brand-950">{item.title}</h3>
-                <p className="mt-4 text-sm leading-8 text-muted">{item.description}</p>
-              </article>
-            ))}
+          <div className="mt-16 space-y-20 sm:space-y-24 lg:space-y-28">
+            {timeline.map((item, idx) => {
+              const isReversed = idx % 2 === 1;
+              const accentColors = ["terracotta", "sage", "brand", "terracotta", "sage"] as const;
+              const accent = accentColors[idx % accentColors.length];
+
+              return (
+                <div
+                  key={item.title}
+                  className={cn(
+                    "grid items-center gap-8 lg:grid-cols-2 lg:gap-14",
+                    isReversed && "[&>*:first-child]:order-2 [&>*:last-child]:order-1",
+                  )}
+                  style={({ } as React.CSSProperties)}
+                >
+                  <div className="space-y-5">
+                    <div className="inline-flex items-center gap-3">
+                      <Factory
+                        className={cn(
+                          "h-5 w-5",
+                          accent === "terracotta"
+                            ? "text-terracotta-600"
+                            : accent === "sage"
+                            ? "text-sage-500"
+                            : "text-brand-600",
+                        )}
+                      />
+                      <p
+                        className={cn(
+                          "text-xs font-semibold uppercase tracking-[0.26em]",
+                          accent === "terracotta"
+                            ? "text-terracotta-600"
+                            : accent === "sage"
+                            ? "text-forest-500"
+                            : "text-brand-700",
+                        )}
+                      >
+                        Milestone · {item.year}
+                      </p>
+                    </div>
+                    <h3 className="font-editorial text-3xl font-semibold leading-[1.1] tracking-tight text-charcoal-800 sm:text-4xl lg:text-[2.5rem]">
+                      {item.title}
+                    </h3>
+                    <p className="max-w-xl text-base leading-8 text-muted sm:text-[1.02rem]">
+                      {item.description}
+                    </p>
+                  </div>
+
+                  <div className="overflow-hidden">
+                    <div className="w-full overflow-hidden">
+                      <img
+                        src={item.image}
+                        alt={item.title}
+                        className="h-full w-full aspect-[40/21] object-cover lg:aspect-[16/7]"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
