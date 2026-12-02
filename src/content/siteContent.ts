@@ -92,25 +92,25 @@ export const trustPillars = [
     key: "quality",
     title: "Pharma-Grade Quality",
     description:
-      "Each batch undergoes rigorous quality checks before delivery to clients.",
+      "Manufactured under strict GMP (Good Manufacturing Practices) standards.",
   },
   {
     key: "protection",
     title: "Effective Protection",
     description:
-      "Specially formulated ethanol-based disinfectant effective against bacteria, fungi, and viruses.",
+      "Formulated with WHO-recommended alcohol concentration for maximum germ defense.",
   },
   {
     key: "skin-friendly",
-    title: "Instant Dry, Non-Sticky Use",
+    title: "Skin-Friendly",
     description:
-      "Apply without water on palms and the back of hands for fast drying and a non-sticky feel.",
+      "Enriched with moisturizers to prevent dryness and keep hands soft.",
   },
   {
     key: "trusted",
-    title: "Institutional Supply Ready",
+    title: "Trusted by Professionals",
     description:
-      "Available for bulk supply, wholesale, stockists, and institutional sales.",
+      "Used in hospitals, clinics, and workplaces across industries.",
   },
 ];
 
@@ -157,16 +157,16 @@ export const products: ProductContent[] = [
   {
     slug: "hand-sanitizer",
     name: "Sanjivani Hand Sanitizer",
-    shortDescription: "A specially formulated ethanol-based disinfectant for hand hygiene and surface disinfection.",
+    shortDescription: "Pure Protection, Every Drop. Pharma-grade hand sanitizer manufactured under strict GMP standards with WHO-recommended alcohol concentration.",
     heroSummary:
-      "Designed for effective use against bacteria, fungi, and viruses, with instant drying, a non-sticky feel, and suitability for both hand use and disinfecting selected surfaces.",
+      "Pure Protection, Every Drop. Formulated with WHO-recommended alcohol concentration for maximum germ defense. Pharma-grade quality manufactured under strict GMP standards, enriched with moisturizers to keep hands soft — trusted by hospitals, clinics, and workplaces across industries.",
     detailedDescription:
-      "Sanjivani Hand Sanitizer is a specially formulated ethanol-based disinfectant that is effective against bacteria, fungi, and viruses. It is used without water by applying on the palm and rubbing across the back of the hands. The sanitizer dries instantly with a non-sticky feeling. It can also be used for disinfecting surfaces such as gym equipment, toilet seats, and other touch surfaces by applying on cotton or cloth and wiping the area. Manufactured by Sahkar Maharshi Shankarrao Kolhe Sahkari Sakhar Karkhana, Kopargaon, each batch undergoes rigorous quality checks before delivery to clients.",
+      "Sanjivani Hand Sanitizer — Pure Protection, Every Drop. A specially formulated ethanol-based disinfectant manufactured under strict GMP (Good Manufacturing Practices) standards. Formulated with WHO-recommended alcohol concentration for maximum germ defense against bacteria, fungi, and viruses. Enriched with moisturizers to prevent dryness and keep hands soft. It is used without water by applying on the palm and rubbing across the back of the hands, drying instantly with a non-sticky feeling. It can also be used for disinfecting surfaces such as gym equipment, toilet seats, and other touch surfaces by applying on cotton or cloth and wiping the area. Trusted by professionals across hospitals, clinics, and workplaces. Manufactured by Sahkar Maharshi Shankarrao Kolhe Sahkari Sakhar Karkhana, Kopargaon, each batch undergoes rigorous quality checks before delivery to clients.",
     keyHighlights: [
-      "Use without water by applying on palms and rubbing over both hands",
-      "Dries instantly with a non-sticky feel",
-      "Can be used on surfaces such as gym equipment and toilet seats",
-      "Available for retail, wholesale, stockist, and institutional supply",
+      "Pharma-Grade Quality: Manufactured under strict GMP standards",
+      "Effective Protection: WHO-recommended alcohol concentration for maximum germ defense",
+      "Skin-Friendly: Enriched with moisturizers to prevent dryness and keep hands soft",
+      "Trusted by Professionals: Used in hospitals, clinics, and workplaces across industries",
     ],
     usageOrIndication: [
       "Apply directly on the palm and rub across the back of the hands. No water is required.",
@@ -265,7 +265,7 @@ export const timeline: TimelineItem[] = [
     year: "2021",
     title: "R&D Plant Inauguration",
     description:
-      "The Sanjivani Pharma R&D plant was inaugurated on 7 July 2021 by Hon'ble Shri. Shekharji Gaikwad, Commissioner of Sugar, marking the formal launch of pharma-grade manufacturing within the cooperative fold.",
+      "The Pharma Division R&D Plant was inaugurated by Hon'ble Shri. Shekharji Gaikwad So, Commissioner of Sugar on 7th July 2021, marking the formal launch of pharma-grade manufacturing within the cooperative fold.",
     image: "/images/timeline/4.png",
   },
   {
@@ -285,7 +285,7 @@ export const contactDetails = {
   secondaryPhone: "8411003064",
   note:
     "For product enquiries and supply discussions, contact the office numbers below or write to the company email.",
-  email: "ssskltd@gmail.com",
+  email: "contact@sanjivaniedge.com",
   mapUrl:
     "https://www.google.com/maps?q=The%20Sanjivani%20(Takli)%20Sahakari%20Sakhar%20Karkhana%20Ltd%2C%20Kopargaon&output=embed",
 };

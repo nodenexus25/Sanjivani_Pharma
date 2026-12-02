@@ -48,9 +48,11 @@ export default function Home() {
 
   const flagshipProduct = products.find((p) => p.tier === "flagship");
   const rdProducts = products.filter((p) => p.tier === "rd");
-  const homeTimeline = timeline.filter(
-    (item) => item.year === "1962" || item.year === "2021",
-  );
+  const homeTimeline = timeline.filter((item) => item.year === "2021").map((item) => ({
+    ...item,
+    description:
+      "Pharma Division R&D Plant was inaugurated by Hon'ble Shri. Shekharji Gaikwad So, Commissioner of Sugar on 7th July 2021.",
+  }));
 
   const [activeSlide, setActiveSlide] = useState(0);
   useEffect(() => {

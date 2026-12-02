@@ -18,7 +18,7 @@ describe("Sanjivani Pharma website", () => {
 
     expect(view.getByRole("heading", { name: /our flagship sanitizer range, presented with procurement clarity\./i })).toBeTruthy();
     expect(view.getByRole("heading", { name: /sanjivani hand sanitizer/i })).toBeTruthy();
-    expect(view.getByRole("heading", { name: /sanjivani group founded/i })).toBeTruthy();
+    expect(view.getByRole("heading", { name: /r&d plant inauguration/i })).toBeTruthy();
     expect(view.getByRole("heading", { name: /retail supply/i })).toBeTruthy();
     expect(view.getByRole("heading", { name: /wholesale & stockist/i })).toBeTruthy();
     expect(view.getByRole("heading", { level: 3, name: "Paracetamol" })).toBeTruthy();
